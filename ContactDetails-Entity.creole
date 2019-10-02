@@ -1,0 +1,13 @@
+{{{
+
+ContactDetails {
+
+phone: number
+businessphone1: number
+businessphone2: number
+businessemail: string
+fax: string
+webpage: string
+
+}
+}}}
