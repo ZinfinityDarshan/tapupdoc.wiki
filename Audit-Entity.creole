@@ -1,0 +1,12 @@
+{{{
+
+Audit {
+
+createdon: datetime
+updatedon: datetime
+createdby: User.id
+updatedby: User.id
+updatedondate: date
+
+}
+}}}
