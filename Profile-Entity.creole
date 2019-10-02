@@ -1,0 +1,22 @@
+{{{
+Profile {
+
+
+bio: string
+template: string
+email: string
+mobileno: number
+prefix: string (Mr,Ms,Mrs)
+firstname: string
+middlename: string
+lastname: string
+companyname: string
+deptname: string
+jobtitle: string
+address: Address
+contactdetails: ContactDetails
+template: string (img source of particular template)
+
+
+}
+}}}
