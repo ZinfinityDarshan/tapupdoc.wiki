@@ -16,7 +16,7 @@ jobtitle: string
 address: Address
 contactdetails: ContactDetails
 template: string (img source of particular template)
-
+profilepic: string
 
 }
 }}}
