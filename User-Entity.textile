@@ -1,6 +1,6 @@
 <pre><code>
 
-User {
+User extends Audit{
 
 username: string
 password: string
