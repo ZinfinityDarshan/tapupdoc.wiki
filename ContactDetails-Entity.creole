@@ -1,6 +1,6 @@
 {{{
 
-ContactDetails {
+ContactDetails extends Audit{
 
 phone: number
 businessphone1: number
